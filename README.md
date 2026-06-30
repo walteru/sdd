@@ -140,6 +140,11 @@ debes leer specs/001-nombre-feature/prompts/SINGLE_DEVELOPER.txt
 python3 -m unittest test_sdd -v
 ```
 
+## Tutorial
+
+El recorrido paso a paso, con el mismo ejemplo de `examples/001-demo/`, está
+acá: [sdd: especificá antes de delegarle una idea a un agente de IA](https://sincrodev.com/tutorials/sdd-spec-driven-development-antes-de-los-agentes/).
+
 ## Licencia
 
 MIT — ver [`LICENSE`](LICENSE).
