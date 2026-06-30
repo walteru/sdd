@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Salida generada por sdd.py si se corre en la raiz del repo
+# (el contenido de ejemplo intencional vive en examples/001-demo/)
+/.specify/
+/specs/
+
+# Editores / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json

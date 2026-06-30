@@ -1,0 +1,44 @@
+# Prompt DEV: exportar reporte csv
+
+Debes leer estas fuentes desde la raiz del proyecto:
+
+1. ./.specify/memory/constitution.md
+2. ./specs/001-exportar-reporte-csv/spec.md
+3. ./specs/001-exportar-reporte-csv/plan.md
+4. ./specs/001-exportar-reporte-csv/tasks.md
+
+Rol: DEV
+
+Primera pasada: analiza y propone sin modificar codigo. Implementa solo cuando el coordinador lo pida explicitamente.
+
+Reglas:
+
+- La spec define el comportamiento esperado.
+- El plan explica la estrategia tecnica, pero no puede ampliar alcance por si mismo.
+- Las tasks ordenan el trabajo; si contradicen la spec, reporta la contradiccion.
+- No conviertas dudas, riesgos o seguimiento opcional en alcance automatico.
+- Si falta una decision de negocio bloqueante, pregunta antes de implementar.
+- Si existe un supuesto tecnico razonable y reversible, declaralo y avanza segun tu rol.
+- Mantene separado: cumplimiento del requerimiento, riesgos, mejoras opcionales y fuera de alcance.
+
+Formato esperado:
+
+dev:
+
+CRITERIOS DE ACEPTACION:
+* ...
+
+PLAN / REVISION:
+* ...
+
+VALIDACION:
+* ...
+
+RIESGOS Y SUPUESTOS:
+* ...
+
+SEGUIMIENTO OPCIONAL / FUERA DE ALCANCE:
+* ...
+
+CIERRE:
+* ...
